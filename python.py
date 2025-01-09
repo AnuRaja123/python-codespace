@@ -5,6 +5,7 @@ def countcharactertype(str):
     digit=0
     for i in range (0,len(str)):
         ch=str[i]
+        
         if((ch>='a'and ch<='z')):
             ch=ch.lower()
             if[ch=='a'or ch=='e' or ch=='i' or ch=='o' or ch=='u']:
