@@ -1,4 +1,4 @@
-a=500
+b=500
 PIN=1234
 chances=3
 print("**********WELCOME TO SBI**********")
