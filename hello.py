@@ -12,7 +12,7 @@ def math_quiz_game():
 def color_guessing_game():
     color=["red","blue","green,""yellow"]
     chosen_color=random.choice(color)
-    print(f"guess the color from:{'.',join(color)}")
+    print(f"guess the color from:{'.',(color)}")
     guess=input("your guess:").lower()
     if guess==chosen_color:
         print("you gussed it right!")
@@ -30,7 +30,7 @@ def play_game():
         print("invaild choice")
     again=input("do you want to play again?(yes/no):").lower()
     if again=="yes":
-        play__game()
+        play_game()
     else:
         print({"goodbye!"})
 play_game()

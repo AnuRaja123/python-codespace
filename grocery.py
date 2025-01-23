@@ -8,7 +8,7 @@ def display_bill(cart):
     total=0
     for item,price,quantity in cart:
         total+=price*quantity
-        print(f"{item}x{quantity}=₹{price*quantity:.2f}")
+        print(f"{item}*{quantity}=₹{price*quantity:.2f}")
         print(f"total bill:rs float:.2f")
 def grocery_store():
     cart=[]
