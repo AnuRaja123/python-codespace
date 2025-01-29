@@ -1,0 +1,9 @@
+student={'name:','class:','marks:'{'math:0','science:0','english:0'}}
+student['name']=input("Enter the student|'s name:")
+student['class']=input("Enter the students|'s class:")
+student['marks']['math']=float(input("Enter the sudent|'s math marks:"))
+student['mark']['science']=float(input("Enter the sudent|'s science marks:"))
+student['marks']['english']=float(input("Enter the student|'s english marks"))
+total_marks=sum(student['marks'].value())
+percentage=total_marks/300*100
+percentage=round(percentage,2)
