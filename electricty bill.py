@@ -28,5 +28,6 @@ elif connection_type==3:
 else:
      print("Invalid choice!please restart the program")
      bill=None
-     print("The electricity bill for{units} units is:₹{bill:2f}")
+if bill is not None:
+     print(f"The electricity bill for{units} units is:₹{bill:2f}")
           
