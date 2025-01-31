@@ -1,0 +1,15 @@
+def is_palindrome(num):
+    # Convert number to string to easily reverse it
+    num_str = str(num)
+    # Check if the number is equal to its reverse
+    return num_str == num_str[::-1]
+
+# Input from the user
+number = int(input("Enter a number: "))
+
+# Check if the number is a palindrome
+if is_palindrome(number):
+    print(f"{number} is a palindrome.")
+else:
+    print(f"{number} is not a palindrome.")
+
