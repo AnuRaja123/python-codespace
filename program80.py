@@ -1,0 +1,20 @@
+# Function to find the largest of three numbers
+def find_largest(a, b, c):
+    # Compare the numbers and return the largest one
+    if a >= b and a >= c:
+        return a
+    elif b >= a and b >= c:
+        return b
+    else:
+        return c
+
+# Input from user
+num1 = float(input("Enter the first number: "))
+num2 = float(input("Enter the second number: "))
+num3 = float(input("Enter the third number: "))
+
+# Find the largest number
+largest = find_largest(num1, num2, num3)
+
+# Display the result
+print(f"The largest number is: {largest}")

@@ -1,0 +1,16 @@
+import numpy as np
+
+# Create a 3x3 matrix
+matrix = np.array([[1, 2, 3],
+                   [4, 5, 6],
+                   [7, 8, 9]])
+
+# Calculate the transpose of the matrix
+transpose_matrix = np.transpose(matrix)
+
+# Display the original matrix and its transpose
+print("Original Matrix:")
+print(matrix)
+
+print("\nTranspose of the Matrix:")
+print(transpose_matrix)
